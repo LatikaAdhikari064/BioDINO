@@ -30,29 +30,21 @@ The project demonstrates how biological knowledge can be integrated into self-su
 # Project Pipeline
 
 Dataset
-↓
 
 Baseline DINO Feature Extraction
-↓
 
 Attention Map Generation
-↓
 
 Biological Prior Extraction
-↓
 
 Bio-aware Attention Fusion
-↓
 
 Knowledge Distillation
-↓
 
 BioDINO Training
-↓
 
 Evaluation & Visualization
 
----
 
 ## Methodology
 
@@ -88,13 +80,14 @@ Evaluation using:
 
 ---
 
-## Results
 
-| Metric | Value |
-|---------|------|
-| Accuracy | XX % |
-| F1 Score | XX |
-| ROC-AUC | XX |
+## Results
+| Metric               | DINO      | BioDINO                | Interpretation                  |
+| -------------------- | --------- | ---------------------- | ------------------------------- |
+| Silhouette Score     | 0.3399    | **0.3629**             | Better cluster separation       |
+| Davies-Bouldin Index | **1.266** | 1.426                  | Slightly less compact clusters  |
+| Stability            | 0.070339  | 0.070449               | Nearly identical robustness     |
+| t-SNE                | Baseline  | Better visual grouping | Improved embedding organization |
 
 BioDINO demonstrates improved representation quality by aligning learned attention with biologically meaningful regions.
 
@@ -104,27 +97,13 @@ BioDINO demonstrates improved representation quality by aligning learned attenti
 
 ### Pipeline
 
-![Pipeline](images/pipeline.png)
-
----
-
-### Attention Comparison
-
-![Attention](images/attention_maps.png)
+![Pipeline](pipeline.png)
 
 ---
 
 ### t-SNE Embeddings
 
-![tSNE](images/tsne.png)
-
----
-
-### Evaluation
-
-![Results](images/results.png)
-
----
+![tSNE](tsne.png)
 
 ## Technologies
 
@@ -147,17 +126,7 @@ BioDINO demonstrates improved representation quality by aligning learned attenti
 - Foundation model adaptation
 - Clinical deployment
 
----
 
-## Citation
-
-If you use this repository, please cite:
-
-BioDINO: Biology-Aware Self-Supervised Representation Learning for Histopathology Images.
-
----
-
-## Author
 
 **Latika Adhikari**
 
